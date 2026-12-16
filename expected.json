@@ -1,0 +1,30 @@
+[
+  [
+    {
+      "id": "B",
+      "latest": 102
+    },
+    {
+      "id": "A",
+      "latest": 17
+    },
+    {
+      "id": "C",
+      "latest": 6
+    }
+  ],
+  [
+    {
+      "id": "A",
+      "change_count": 5
+    },
+    {
+      "id": "B",
+      "change_count": 2
+    },
+    {
+      "id": "C",
+      "change_count": -1
+    }
+  ]
+]

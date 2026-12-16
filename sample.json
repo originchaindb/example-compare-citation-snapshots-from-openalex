@@ -1,0 +1,17 @@
+[
+  {
+    "id": "A",
+    "previous": 12,
+    "latest": 17
+  },
+  {
+    "id": "B",
+    "previous": 100,
+    "latest": 102
+  },
+  {
+    "id": "C",
+    "previous": 7,
+    "latest": 6
+  }
+]
