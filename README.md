@@ -68,7 +68,7 @@ FROM unishop.citations
 ORDER BY change_count DESC;
 ```
 
-Sort by the change instead. Paper A gained five. C lost one, perhaps after a data correction. Compare snapshots using the same Open Alex identifier.
+Sort by the change instead. Paper A gained five. C lost one, perhaps after a data correction. Compare snapshots using the same OpenAlex identifier.
 
 ```json
 [
