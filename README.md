@@ -1,6 +1,6 @@
 # Compare citation snapshots from OpenAlex
 
-**Research publishing** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3809) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#compare-citation-snapshots-from-openalex)
+**Research publishing** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3809)
 
 **Which paper gained the most citations?** A research newsletter highlights recent changes. The paper with the largest lifetime count may have changed very little since the last issue.
 
